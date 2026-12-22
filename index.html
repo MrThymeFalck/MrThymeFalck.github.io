@@ -14,7 +14,7 @@
   Genereret fra source_of_truth/ i videnssystem. Kun poster med status: verificeret.
   Rettelser foretages i source_of_truth/, hvorefter siden genereres igen.
   Tal er beregnet pr. december 2026 (fx år i Københavns Kommune fra ans-04).
-  OFFENTLIG KOPI af videnssystem/cv.html: kun udsagn med samtykke "offentlig"; noindex.
+  OFFENTLIG KOPI af videnssystem/cv.html: uden telefonnummer; noindex.
 -->
 <style>
 :root{
@@ -251,6 +251,18 @@ section.alt .pq{background:#fff}
 .q .dbody{font-size:.86rem; color:var(--text); padding-bottom:10px}
 .q .dbody p{margin-bottom:.6em}
 .q .note{font-size:.74rem; color:var(--faint)}
+.q .who b{display:block; font-size:.8rem; color:var(--ink); text-transform:none; letter-spacing:0; font-weight:600; margin-bottom:2px}
+.q .who span{display:block}
+.q p.ex{margin:0 0 10px}
+.q:target, .q.flash{outline:2px solid var(--accent); outline-offset:2px}
+.pqlink{display:grid; grid-template-columns:auto 1fr auto; gap:2px 12px; align-items:baseline; margin:12px 0 4px; padding:10px 14px; background:var(--bg-alt); border-left:3px solid var(--accent); color:var(--ink); font-size:.84rem}
+section.alt .pqlink{background:#fff}
+.pqlink:hover{text-decoration:none; background:var(--accent-soft)}
+.pqlink span{font-size:.68rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--accent)}
+.pqlink em{grid-column:2; font-style:normal; color:var(--muted); font-size:.78rem}
+.pqlink i{grid-row:1; grid-column:3; font-style:normal; font-weight:600; color:var(--accent); white-space:nowrap}
+.pqlink i::after{content:" →"}
+@media (max-width:560px){.pqlink{grid-template-columns:1fr}.pqlink em,.pqlink i{grid-column:1; grid-row:auto}}
 
 /* ---------- 08 Uddannelse ---------- */
 table.t{width:100%; border-collapse:collapse; font-size:.9rem}
@@ -385,7 +397,6 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
     <p class="bluf"><strong>28 års erfaring</strong> med at omsætte strategiske udviklingsinitiativer til forankret praksis – særligt i komplekse driftsorganisationer med mange aktører og interesser.</p>
     <div class="contact">
       <a href="mailto:morten.thyme@proton.me">morten.thyme@proton.me</a>
-      <a href="tel:+4540730710">+45 40 73 07 10</a>
       <a href="https://www.linkedin.com/in/mortenthymefalck" target="_blank" rel="noopener">linkedin.com/in/mortenthymefalck</a>
       <span>København S</span>
     </div>
@@ -667,7 +678,7 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
             <div class="sub"><b>Ladeinfrastruktur til elbiler</b><span>Afstemt med eksisterende IT-opsætning og målet om 85 % alternative drivlinjer.</span></div>
             <div class="sub"><b>Fleet Management- og GPS-implementering</b><span>Del af programmet for kommunens flåde af el-, brint- og konventionelle køretøjer.</span></div>
             <div class="sub"><b>Afregning og fremtidigt administrativt setup for kommunens køretøjer</b><span>Del af samme program.</span></div>
-            <blockquote class="pq">Every stakeholder will always be aware of what is expected from them as participants, and the spin-off's from a project, when Morten is Project Manager.<cite>Samarbejdspartner, IT · Københavns Kommune · 2013</cite></blockquote></div></details>
+            <a class="pqlink" href="#uds-04"><span>Udsagn</span><b>Samarbejdspartner, IT</b><em>Københavns Kommune · 2013-01-16</em><i>Læs hele udsagnet</i></a></div></details>
           <details class="ini tg" id="ans-04-10"><summary><span class="tt">EU-udbud af ambulancer</span><span class="pp">2012 – 2015</span><span class="rr">Projektleder</span><span class="hl">Over 25 mio. kr.</span></summary>
             <div class="dbody"><p>Ledelse af den del af EU-udbuddet af ambulancer, der omhandlede materiel, samt styring af materielkonsulenterne i samarbejdet med Københavns Brandvæsens (nu Hovedstadens Beredskab) specialister, herunder ambulanceførere; i samarbejde med Horten Advokatpartnerselskab. Viden om ambulancer som kritisk leverance i forhold til indkøb og opbygning samt FAT- og SAT-test (fabriks- og stedsaccepttest).</p>
             <div class="lbl">Resultat</div><ul><li>Ledede materieldelen af et EU-udbud af ambulancer for over 25 mio. kr. og styrede materielkonsulenterne i samarbejdet med Københavns Brandvæsens specialister, herunder ambulanceførere</li></ul></div></details>
@@ -679,14 +690,16 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
           <p>En GIS-dataenhed med data governance som fundament, Danmarks største fyldemelderprojekt og en Power BI-baseret enhedsprismodel til politiske beslutninger.</p>
           <details class="ini tg" id="ans-04-11"><summary><span class="tt">GIS-dataenhed og tværgående projektenhed</span><span class="pp">2016 – d.d.</span><span class="rr">Medopbygning sammen med enhedschef; faglig ledelse af tre til syv medarbejdere i perioder (ikke formelt personaleansvar)</span><span class="hl">Datakvaliteten forbedret med 30 %</span></summary>
             <div class="dbody"><p>Opbygning fra rekruttering til faste arbejdsgange og kultur; data governance og master data management med RACI som styringsmodel.</p>
-            <div class="lbl">Resultat</div><ul><li>Forbedrede datakvaliteten med 30 % gennem data governance og master data management</li></ul></div></details>
+            <div class="lbl">Resultat</div><ul><li>Forbedrede datakvaliteten med 30 % gennem data governance og master data management</li></ul>
+            <blockquote class="pq">Morten opfattes som særdeles kompetent, er proaktiv, følger opgaverne til dørs og har meget høj kvalitet i opgaveløsningen<cite>Enhedschef, Kørsels- og Vintertjenesten (efter samråd med driftskoordinatorer) · Københavns Kommune</cite></blockquote></div></details>
           <details class="ini tg" id="ans-04-12"><summary><span class="tt">Fyldemelderprojekt (Smart City) med 1.200 sensorer i byens affaldskurve</span><span class="pp">fra 2016</span><span class="rr">Programleder; leder af GIS-team på fire specialister og by-inventarteam på tre personer</span><span class="hl">Danmarks største fyldemelderprojekt</span></summary>
             <div class="dbody"><p>Storskalatest af datastyret tømning, forberedt gennem markedsdialog; samarbejde med internt og eksternt IT-scrumteam.</p>
-            <div class="lbl">Resultat</div><ul><li>Ledede Danmarks største fyldemelderprojekt med 1.200 sensorer i byens affaldskurve</li></ul></div></details>
+            <div class="lbl">Resultat</div><ul><li>Ledede Danmarks største fyldemelderprojekt med 1.200 sensorer i byens affaldskurve</li></ul>
+            <blockquote class="pq">Morten er en god samarbejdspartner, der lyttede til alle og kunne omsætte ønsker og problematikker til løsninger i krydsfeltet mellem driften, administrationen og de eksterne partnere<cite>Driftskoordinator, Byinventar · Københavns Kommune</cite></blockquote></div></details>
           <details class="ini tg" id="ans-04-15"><summary><span class="tt">Serviceniveaumodel, senere Power BI-baseret enhedsprismodel</span><span class="pp">2022 – 2025</span><span class="rr">Teamleder og Product Owner; leder af seks interne specialister</span><span class="hl">Referenceramme til benchmarking og politiske beslutninger</span></summary>
             <div class="dbody"><p>Igangsat af en politisk bestilt budgetanalyse, der afdækkede behovet for nye enhedspriser. Modellen startede i 2021; ansvaret lå hos mig fra 2022 til 2025. Hjemtagelse fra EY Consulting; videreudvikling på tværs af drift, driftsstøtte, politisk sekretariat, økonomi og digitalisering.</p>
             <div class="lbl">Resultat</div><ul><li>Skabte en referenceramme med GIS- og tidsregistreringsdata, som muliggør benchmarking til politiske beslutninger og driftsnære dialoger</li></ul>
-            <blockquote class="pq">Morten kan få musikken til at spille i et orkester uden dirigent<cite>Projektdeltager (nu datakonsulent) · Københavns Kommune · 2024</cite></blockquote></div></details>
+            <a class="pqlink" href="#uds-02"><span>Udsagn</span><b>Projektdeltager (nu datakonsulent)</b><em>Københavns Kommune · 2024-05-15</em><i>Læs hele udsagnet</i></a></div></details>
           <details class="ini tg" id="ans-04-13"><summary><span class="tt">Forsknings- og innovationsprojekt om remote sensing</span><span class="pp">ca. 3 mdr.</span><span class="rr">Deltager · enkeltstående faciliteringsopgave</span></summary>
             <div class="dbody"><p>Test af drone og kameraer på kørende materiel til optælling af byudstyr; foranalyse med risikoafdækning af GDPR og kommunalfuldmagt.</p></div></details>
         </div>
@@ -697,14 +710,17 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
           <p>I dag de øvrige forvaltningers samlede indgang på arealplejeområdet – med tætte relationer i bl.a. KEJD, ByK og KeK og erfaring med kriser i driften.</p>
           <details class="ini tg" id="ans-04-16"><summary><span class="tt">Digitalisering og samling af arealpleje på tværs af kommunen (Tværgående Arealpleje, TAP)</span><span class="pp">2020 – d.d.</span><span class="rr">Teamleder og projektleder; områdechefens sparringspartner</span><span class="hl">18 mio. kr. opgaveflyt · 2 mio. kr. besparelser · +30 % effektivitet</span></summary>
             <div class="dbody"><p>Opbygning fra bunden og skalering af den indtægtsdækkede Tværgående Arealpleje (TAP); centralisering og digitalisering af arealplejeopgaver efter politisk besluttet opgaveflyt (18 mio. kr.); business case, betalingsmodel og rapportering til fælleskommunal ejendomskreds; kombination af udvikling og drift; interessenthåndtering på ledelsesniveau 2, 3 og 4. Som områdechefens sparringspartner i driftsledelsen af syv enhedschefer under opgaveflyttet.</p>
-            <div class="lbl">Resultater</div><ul><li>Gennemførte et politisk besluttet opgaveflyt på 18 mio. kr. med centralisering og digitalisering af arealplejeopgaver</li><li>Business casen gav besparelser på 2 mio. kr. og 30 % øget effektivitet</li></ul></div></details>
+            <div class="lbl">Resultater</div><ul><li>Gennemførte et politisk besluttet opgaveflyt på 18 mio. kr. med centralisering og digitalisering af arealplejeopgaver</li><li>Business casen gav besparelser på 2 mio. kr. og 30 % øget effektivitet</li></ul>
+            <blockquote class="pq">Morten har været god til at lytte til mine afdelingsledere og medarbejderes hverdag. Der er inviteret til dialog og søgt nye samarbejdsformer, så vi alle kan levere den ydelse, der forventes af os med mange snitflader og modsatrettede hensyn<cite>Områdechef, Børne- og Ungdomsforvaltningens Teknik- og Ejendomsservice · Københavns Kommune</cite></blockquote></div></details>
           <details class="ini tg" id="ans-04-17"><summary><span class="tt">Krisekoordinering i arealplejedriften</span><span class="pp">2020 – 21 · 2025 – 26</span><span class="rr">Koordinator og facilitator</span><span class="hl">100 % digital kommunikation fra den ene dag til den anden</span></summary>
             <div class="dbody"><ul><li><b>COVID-19:</b> omstilling til digital kommunikation og opmærkning af byrummet</li><li><b>Vinteren 2025-26:</b> evaluering og vidensopsamling</li><li><b>Sommeren 2026:</b> kommunikation om egeprocessionsspinder</li></ul>
             <div class="lbl">Resultat</div><ul><li>Omstillede kommunikationen om arealplejedriften til 100 % digital i Teams fra den ene dag til den anden under COVID-19</li></ul></div></details>
           <details class="ini tg" id="ans-04-18"><summary><span class="tt">Administrationsprincipper for flagermus i risikotræer</span><span class="pp">ca. 3 mdr.</span><span class="rr">Mediator på tværs af fag, enheder og myndighedsområder · enkeltstående faciliteringsopgave</span></summary>
-            <div class="dbody"><p>Fælles løsning på tværs af fag, enheder, myndighedsområder og systemer.</p></div></details>
+            <div class="dbody"><p>Fælles løsning på tværs af fag, enheder, myndighedsområder og systemer.</p>
+            <blockquote class="pq">Morten var retningsgivende og vedholdende i forhold til formålet. Dette var, med mange interessenter, kulturer og holdninger, med til at opgaven kom i mål<cite>Enhedschef, Grøn Drift City · Københavns Kommune</cite></blockquote></div></details>
           <details class="ini tg" id="ans-04-19"><summary><span class="tt">Effektiviseringscase for bemandede legepladser</span><span class="pp">ca. 3 mdr.</span><span class="rr">Procesfacilitator · enkeltstående faciliteringsopgave</span></summary>
-            <div class="dbody"><p>Direktionsinitiativ: facilitering af et datagrundlag til en effektiviseringsanalyse af Københavns bemandede legepladser med inddragelse af medarbejdere.</p></div></details>
+            <div class="dbody"><p>Direktionsinitiativ: facilitering af et datagrundlag til en effektiviseringsanalyse af Københavns bemandede legepladser med inddragelse af medarbejdere.</p>
+            <blockquote class="pq">Den gode forberedelse i vores indledende møder, og din planlagte approach i forhold til at tune medarbejderne ind på opgaven, har uden tvivl været med til, at vi er kommet godt i gang, og at medarbejderne spiller med, og vi kan komme i mål, med en god konsensus om opgaven.<cite>Enhedschef, Bemandede Legepladser · Københavns Kommune</cite></blockquote></div></details>
           <details class="ini tg" id="ans-04-21"><summary><span class="tt">Afvigelse i miljøcertificeringen af kommunens fedtudskillere</span><span class="pp">2026 · igangværende</span><span class="rr">Facilitator i samarbejde med KEJD</span></summary>
             <div class="dbody"><p>Facilitering af håndteringen af en afvigelse i miljøcertificeringen af kommunens fedtudskillere.</p></div></details>
         </div>
@@ -726,7 +742,7 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
           <summary><h3>180°academy</h3><span class="per muted small">nov. 2007 – okt. 2008</span><span class="ti muted">Office Manager · etablerede kontoret i København · +15 % operationel effektivitet</span></summary>
           <div class="dbody"><p class="resp"><b>Hovedansvar.</b> Etablering af kontoret i København med administrerende direktør og bestyrelse; koordinering af undervisning med partnere som INSEAD og IDEO.</p>
           <div class="lbl">Resultat</div><ul><li>Indførte arbejdsgange og procedurer med bank, revisor og støttefunktioner, som øgede den operationelle effektivitet med 15 %</li></ul>
-          <blockquote class="pq">I know Morten as a very reliant, committed, hands-on and ambitious person, and working with him I have felt that our daily operations have been in the absolute best hands.<cite>Interim Director · 180°academy · 2008</cite></blockquote></div>
+          <a class="pqlink" href="#uds-06"><span>Udsagn</span><b>Interim Director</b><em>180°academy · 2008-08-04</em><i>Læs hele udsagnet</i></a></div>
         </details>
       </article>
 
@@ -736,7 +752,7 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
           <summary><h3>Microsoft International</h3><span class="per muted small">nov. 2004 – jun. 2007</span><span class="ti muted">Projektleder · EMEA-hovedkvarteret · +40 % partnerengagement · best practice på verdensplan</span></summary>
           <div class="dbody"><p class="resp"><b>Hovedansvar.</b> Opbygning af Public Sector-løsningsportal til markedsføring af partnerløsninger; primært EMEA (Europa, Mellemøsten, Afrika), dernæst LATAM og USA, indtil portalen blev tilpasset til verdensplan.</p>
           <div class="lbl">Resultater</div><ul><li>Øgede partnerengagementet med 40 % på tværs af EMEA</li><li>Løsningsportalen blev anerkendt som best practice på verdensplan i Microsoft</li></ul>
-          <blockquote class="pq">He has shown ability to deal with high complexity and workload, without losing overview and direction.<cite>Leder, Microsoft EMEA · direkte leder · 2008</cite></blockquote></div>
+          <a class="pqlink" href="#uds-08"><span>Udsagn</span><b>Leder, Microsoft EMEA</b><em>Microsoft International · 2008-03-31</em><i>Læs hele udsagnet</i></a></div>
         </details>
       </article>
 
@@ -749,7 +765,7 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
             <li><b>2000–2002:</b> Assistent for skandinavisk og baltisk direktør for erhvervsturisme</li>
             <li><b>2002–2004:</b> Assistent for projektdirektøren ved opførelsen af SAS' nye domicil</li></ul>
           <div class="lbl">Resultat</div><ul><li>Udvalgt som én af 25 trainees blandt 1.500 ansøgere til SAS' traineeprogram</li></ul>
-          <blockquote class="pq">Morten has accomplished all these different projects with great passion and good results.<cite>Leder, SAS Scandinavia Promotion · 2008</cite></blockquote></div>
+          <a class="pqlink" href="#uds-05"><span>Udsagn</span><b>Leder, SAS Scandinavia Promotion</b><em>SAS-Gruppen · 2008-10-26</em><i>Læs hele udsagnet</i></a></div>
         </details>
       </article>
     </div>
@@ -779,7 +795,7 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
           <h3>Sådan leder og samskaber jeg</h3>
           <p>Jeg skaber resultater gennem andre ved at gøre retningen tydelig og lade fagligheden komme til orde. Forandring lykkes bedst, når den sker trinvist, med tæt inddragelse af kolleger, andre forvaltninger og eksterne partnere og med systematisk opfølgning på fremdriften.</p>
           <p>I hverdagen bruger jeg Kanban og Lean til at give overblik over opgaver og kapacitet, også når der pludselig kommer akutte opgaver ind. Medarbejderne skal kunne se, hvad der er vigtigst nu, og hvorfor. I en ny enhed aftaler vi tidligt fælles spilleregler for kommunikation, samarbejde, prioritering og videndeling, så kulturen bygges bevidst fra første dag.</p>
-          <blockquote class="pq">Han formåede også at give os en tydeligere mål og retning i et ellers kompliceret og diffust projekt, der var født af mange, men ejet af ingen.<cite>Projektdeltager (nu datakonsulent) · Københavns Kommune · 2024</cite></blockquote>
+          <a class="pqlink" href="#uds-02"><span>Udsagn</span><b>Projektdeltager (nu datakonsulent)</b><em>Københavns Kommune · 2024-05-15</em><i>Læs hele udsagnet</i></a>
         </div>
       </div>
 
@@ -824,7 +840,7 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
             <details class="tg"><summary>Risikostyring på projekt-, program- og organisationsniveau</summary><div class="dbody"><a href="#ans-04-12">Fyldemelderprojekt</a><a href="#ans-04-15">Enhedsprismodel</a><a href="#ans-04-16">TAP</a></div></details>
             <details class="tg"><summary>Offentlige udbud og indkøb</summary><div class="dbody"><a href="#ans-04-05">FM-kravspecifikation</a><a href="#ans-04-09">Fleet Management</a><a href="#ans-04-10">EU-udbud af ambulancer</a><a href="#uddannelse">Kursus i udbudsret</a></div></details>
             <details class="tg"><summary>Forhandling, markedsdialog og konflikthåndtering</summary><div class="dbody">Markedsanalyse og tidlig leverandørdialog før udbud, dialog under udbud og opstartsmøder efter udbud.<br><a href="#ans-04-05">FM-kravspecifikation</a><a href="#ans-04-09">Fleet Management</a><a href="#ans-04-10">Ambulancer</a><a href="#ans-04-12">Fyldemelderprojekt</a><a href="#uddannelse">Bech-Bruun</a><a href="#uddannelse">Forhandlingsteknik</a></div></details>
-            <details class="tg"><summary>Facilitering og interessenthåndtering på tværs</summary><div class="dbody"><a href="#ans-04-16">TAP</a><a href="#ans-04-18">Flagermus i risikotræer</a><a href="#ans-04-19">Bemandede legepladser</a><a href="#uddannelse">Designtænkning</a></div></details>
+            <details class="tg"><summary>Facilitering og interessenthåndtering på tværs</summary><div class="dbody"><a href="#ans-04-16">TAP</a><a href="#ans-04-18">Flagermus i risikotræer</a><a href="#ans-04-19">Bemandede legepladser</a><a href="#uddannelse">Designtænkning</a><a href="#udsagn">Seks udsagn fra samarbejdspartnere</a></div></details>
             <details class="tg"><summary>Faglig ledelse og udvikling af specialister</summary><div class="dbody"><a href="#ans-04-04">Fire konsulenter</a><a href="#ans-04-09">Fem materielkonsulenter</a><a href="#ans-04-11">Tre til syv medarbejdere</a><a href="#uddannelse">MPG</a><a href="#uddannelse">Diplom i ledelse</a></div></details>
             <details class="tg"><summary>Krisehåndtering og beredskab i driften</summary><div class="dbody"><a href="#ans-04-17">COVID-19, vinteren 2025-26, egeprocessionsspinder</a></div></details>
             <details class="tg"><summary>Digitalisering og digital transformation</summary><div class="dbody"><a href="#ans-02">Microsoft-portal</a><a href="#ans-04-02">Digitaliseringsenhed</a><a href="#ans-04-16">TAP</a></div></details>
@@ -867,102 +883,93 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
       <div>
         <div class="eyebrow">Udsagn</div>
         <h2>Det siger andre</h2>
-        <p class="lead">Ordrette, offentliggjorte anbefalinger – kun med afsenderens rolle. Referencer oplyses efter aftale.</p>
+        <p class="lead">Alle 17 udsagn gengives ordret – kun med afsenderens rolle. Udeladelser er markeret med […]. Referencer oplyses efter aftale.</p>
       </div>
     </div>
     <div class="body">
       <div class="feat rv">
         <blockquote>Morten kan få musikken til at spille i et orkester uden dirigent</blockquote>
-        <cite>Projektdeltager (nu datakonsulent) · Københavns Kommune · 2024 – om et komplekst data- og økonomiprojekt overdraget fra en ekstern leverandør</cite>
+        <cite>Projektdeltager (nu datakonsulent) · Københavns Kommune · 2024-05-15</cite>
       </div>
       <div class="qs">
-        <div class="q rv"><div class="who">Projektdeltager · Københavns Kommune · 2024</div>
-          <div class="ex">Trods projektets svære betingelser tog Morten ejerskab over opgaven og formåede at vende situationen […]</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p><b>Morten kan få musikken til at spille i et orkester uden dirigent</b></p>
-            <p>Jeg havde fornøjelsen af at være projektdeltager under Morten i et komplekst data- og økonomiprojekt, der var blevet overdraget fra en ekstern leverandør. Da jeg startede på projektet – lige efter at Morten havde overtaget det – skulle han onboarde mig og hjælpe mig med at etablere relationer til flere projektdeltagere med forskellige faglige profiler og personligheder.</p>
-            <p>Morten havde forberedt sig grundigt inden min tiltrædelse, hvilket gjorde, at jeg hurtigt fik en god forståelse for projektets omfang og mine opgaver. Tak for det!</p>
-            <p>Morten var fremragende til at bygge bro mellem os projektdeltagere, hvilket gav os en klar forståelse af vores roller i projektet. Han formåede også at give os en tydeligere mål og retning i et ellers kompliceret og diffust projekt, der var født af mange, men ejet af ingen.</p>
-            <p>Trods projektets svære betingelser tog Morten ejerskab over opgaven og formåede at vende situationen, så vi kunne arbejde sammen i en meningsfuld retning. Morten var dygtig til at formidle og ”sælge” projektet samt forklare, hvad der var muligt inden for de givne rammer. Dette gav os alle stor tryghed i vores arbejde.</p>
-            <p>Morten har en stor viden om forandring og ledelse. Under vores samarbejde introducerede han mig til nogle effektive organisatoriske forandringsmodeller, som jeg har taget med mig videre og nu videreformidler i min nuværende stilling.</p>
-            <p>Også tak for det!</p></div></details></div>
-
-        <div class="q rv"><div class="who">Projektleder · kollega · Københavns Kommune · 2024</div>
-          <div class="ex">Morten har et skarpt analytisk blik […] han er dygtig til at bevare overblikket, sikre fremdriften og skabe ejerskab og samarbejde under selv meget udfordrende omstændigheder.</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>Jeg har haft fornøjelsen af at arbejde tæt sammen med Morten i Teknik- og Miljøforvaltningen, hvor Morten bl.a. fungerer som projektleder, konsulent og sparringspartner i forskellige sammenhænge.</p>
-            <p>Jeg kender Morten som en professionel og ambitiøs kollega og som en stærk faglig ressource. Morten har et skarpt analytisk blik, og han har med sin store viden og erfaring indenfor projektledelse og procesoptimering bidraget til at sikre styringen og højne kvaliteten i flere udviklingsprojekter. Bl.a. har Morten været med til at optimere og udvikle nye digitale løsninger og arbejdsgange i et tværgående driftsprojekt med de øvrige forvaltninger. Morten har desuden som projektleder i et strategisk vigtigt og komplekst dataudviklingsprojekt vist, at han er dygtig til at bevare overblikket, sikre fremdriften og skabe ejerskab og samarbejde under selv meget udfordrende omstændigheder.</p>
-            <p>Morten er altid opmærksom på muligheder for optimering og samarbejde og gør en dyd ud af at handle på dem, til gavn for både kollegaer og organisation.</p></div></details></div>
-
-        <div class="q rv"><div class="who">Leder · direkte leder · Københavns Kommune · 2020</div>
-          <div class="ex">Jeg oplever, at Morten har fokus på at skabe værdi for forretningen gennem digitalisering og optimering af arbejdsgange og processer.</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>Jeg har været leder for Morten i Teknik og Miljøforvaltningen. Jeg kender Morten som en ambitiøs person med et stort engagement og drive. Jeg oplever, at Morten har fokus på at skabe værdi for forretningen gennem digitalisering og optimering af arbejdsgange og processer. […] I udvikling af afdelingen og forretningsområdet har jeg brugt Morten til sparring, idegenerering og iværksættelse af forskellige initiativer.</p></div></details></div>
-
-        <div class="q rv"><div class="who">Samarbejdspartner, IT · Københavns Kommune · 2013</div>
-          <div class="ex">Morten is the kind of person you can rely on when it comes to meeting deadlines and setting up clear goals to all project participants.</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>"It's my great pleasure to work with Morten Thyme on several projects concerning the infrastructure &amp; implementation of technical setup, regarding the fleet of EV's &amp; conventional vehicles of the municipality of Copenhagen.</p>
-            <p>Our main joined goal is to make sure, that development and implementation of the right solution for the municipality of Copenhagen fleet is aligned with the existing IT-setup &amp; infrastructure driving the goal that 85 % af all vehicles in 2015 are electric or hydrogen-powered.</p>
-            <p>The overall program includes among others, following development projects we collaborate on &amp; secure project management and facilitation:<br>1. Charging infrastructure for EV's<br>2. Fleet Management &amp; GPS implementation<br>3. Safety &amp; service setup for all vehicles<br>4. Transportation planning<br>5. Procurement &amp; Sourcing<br>6. Billing &amp; future administrative setup for the Municipality</p>
-            <p>Morten is the kind of person you can rely on when it comes to meeting deadlines and setting up clear goals to all project participants. Furthermore he is an excellent communicator: Every stakeholder will always be aware of what is expected from them as participants, and the spin-off's from a project, when Morten is Project Manager. I have no doubt that the municipality of Copenhagen, will have the best possible possibility of reaching it's ambitious goals in 2015, with Morten as dedicated Project Manager.</p>
-            <p>Morten's interpersonel skills, track record/experience as Project Manager, strategic mindset, political awareness, dedicated focus &amp; high work ethics makes it a pleasure having a busy &amp; exciting day at work.</p>
-            <p>I hope to collaborate with Morten on future projects as well. For further recommendations I'm avaliable."</p></div></details></div>
-
-        <div class="q rv"><div class="who">Leder, Microsoft EMEA · direkte leder · 2008</div>
-          <div class="ex">His dedication, flexibility and enthusiasm has ensured that all milestones have been delivered with quality and creativity.</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>Morten Thyme […] has been employed in the Headquarter of Microsoft Europe, Middle East, and Africa in a role as Project Leader from November 2004 to June 2007. His main task has been to lead an international, marketing oriented, partner solution portal project. Morten has during the period delivered very high quality results. His dedication, flexibility and enthusiasm has ensured that all milestones have been delivered with quality and creativity. He has shown ability to deal with high complexity and workload, without losing overview and direction.</p>
-            <p>During the period, Morten has been involved in a number of other projects as well. He has supported with implementation of partner solution portals in all regions across the world, and during the period Morten has taken on several extra projects for his EMEA colleagues, always with great passion and results.</p>
-            <p>It has been a great pleasure to work with Morten, and I can only give him my best and warmest recommendation.</p></div></details></div>
-
-        <div class="q rv"><div class="who">Consulting Director · direkte leder · 180°academy · 2008</div>
-          <div class="ex">Morten always delivers high quality results and thought-through solutions.</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>Morten Thyme […] has been employed in 180° Academy as an Office Manager from November 2007 to September 2008 during which period, I have been a Consulting Director, working for the Academy with my team in Berlin. Morten's main tasks have been to manage daily operations and to built up administrative systems and workflow. Morten has worked closely with us in Berlin as well as with the board, proving to be a great team worker and a loyal colleague.</p>
-            <p>Morten always delivers high quality results and thought-through solutions. With a great passion for details, his work style is dedicated and enthusiastic, never losing the overview, even in times with tight deadlines and big workloads. Towards students, partners and subcontractors Morten has always been helpful and resolute, acting in the best interest of the Academy to create a win-win solution.</p>
-            <p>During Morten's employment at the Academy, he has also been involved in numerous projects within sales and marketing. Even in projects not directly related to his core competence, Morten has shown his ability to handle highly complex tasks and create successful solutions.</p>
-            <p>The 180° Academy Board have decided to look for new owners to further develop and manage the Academy, a process currently running. As a result of this process, it has been necessary for us to release Morten from his contract, a decision we are very sorry about, as it is a pleasure to have Morten on our team.</p>
-            <p>I can only give him my best recommendation. Please don't hesitate to call me for further questions.</p></div></details></div>
-
-        <div class="q rv"><div class="who">Interim Director · direkte leder · 180°academy · 2008</div>
-          <div class="ex">I know Morten as a very reliant, committed, hands-on and ambitious person […]</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>As an interim director of 180academy, I have worked with Morten for three months. Morten has been employed by the academy since November 2007 as our Office Manager. Here he has been responsible for our daily operations.</p>
-            <p>I know Morten as a very reliant, committed, hands-on and ambitious person, and working with him I have felt that our daily operations have been in the absolute best hands.</p>
-            <p>Due to the decision of finding another future owner of the academy - and this process is currently running - the board have decided to close down the Copenhagen Office. This means Morten will end his employment with the academy by the end of September 2008.</p>
-            <p>I can warmly recommend Morten in a future similar position. Please feel free to contact me through Morten, in case you would like me to explain the above further.</p></div></details></div>
-
-        <div class="q rv"><div class="who">Leder, SAS Scandinavia Promotion · 2008</div>
-          <div class="ex">His work style and dedication has left a very satisfying result for SAS.</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>After completion of the SAS trainee program, which Morten ended as a trainee in our department called SAS Scandinavia Promotion, we were pleased that Morten could continue working for us until June 30, 2002.</p>
-            <p>Morten worked on a contract where his primarily job was to develop and coordinate different Scandinavian projects in close collaboration with our colleagues in Denmark, Norway, Sweden and Finland. The different projects included development and implementation of a Workspace to improve collaboration and knowledge sharing across the countries. Development of internal business reports to secure a genuine and transparent overview between the countries. Development of internet site for our convention product. Working with and negotiation of Official airline agreements.</p>
-            <p>Morten has accomplished all these different projects with great passion and good results. His work style and dedication has left a very satisfying result for SAS.</p>
-            <p>Morten has in addition gained great insight of both leisure and business tourism and learned to work closely with external partners with different expectations and goals. To sum up we have been very pleased to have Morten onboard. I can only give him my best recommendation.</p></div></details></div>
-
-        <div class="q rv"><div class="who">Mentee · CBS' mentorprogram · 2026</div>
-          <div class="ex">He's the kind of mentor who genuinely cares and listens.</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>I had the great fortune of meeting Morten through the CBS Mentorship Program, where he supported me in a 1:1 mentoring relationship during my job search journey.</p>
-            <p>[…]</p>
-            <p>He's the kind of mentor who genuinely cares and listens. Before each session, he would always ask what I wanted to focus on, and he came prepared with thoughtful, tailored advice. He guided me through several rounds of CV revisions and encouraged me to build a portfolio. Both made a tangible difference in my applications. […]</p>
-            <p>One piece of advice from him has stayed with me: our careers are long marathons, and if our mental state breaks down, recovery takes much longer than prevention. That perspective helped me step back and stay more grounded when things felt overwhelming.</p>
-            <p>What I especially appreciated was his openness to going beyond his own expertise. When I shared my interest in AI, he offered informed perspectives from his professional experience and, recognizing where specialized technical insights would be valuable, proactively facilitated an introduction to a contact in tech R&amp;D. I later had a valuable conversation with that connection, which gave me a clearer sense of possible career paths.</p>
-            <p>Overall, I'm truly grateful for Morten's time, sincerity, and steady encouragement throughout this journey. It made a real difference in how I navigated both the job search and my own mindset in Denmark.</p></div></details></div>
-
-        <div class="q rv"><div class="who">Tidligere studerende · CBS · 2025</div>
-          <div class="ex">He consistently asked the right questions and provided relevant perspectives.</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>I had the pleasure of having Morten as my mentor while I was a student at CBS facing a key decision between continuing my studies (master's degree) or pursuing a job full-time. From the outset, Morten created a clear, structured, and supportive framework for our conversations.</p>
-            <p>Drawing on his own experience and insight, Morten combined honest reflection with practical tools, including prioritization and Descartes' quadrant, to help me structure my thinking and challenge my assumptions. He consistently asked the right questions and provided relevant perspectives.</p>
-            <p>Ultimately, I chose to continue my studies. While that decision later proved not to be the optimal one in itself, the mentorship was highly valuable. The process gave me clarity and confidence, and I have since ended up exactly where I should be.</p></div></details></div>
-
-        <div class="q rv"><div class="who">Mentee · CBS' mentorprogram · 2025</div>
-          <div class="ex">Morten's ability to share relevant perspectives and ask the right questions helped me reflect more clearly on my own priorities […]</div>
-          <details class="tg"><summary>Læs hele udtalelsen</summary><div class="dbody">
-            <p>I had the pleasure of working with Morten through a mentorship program, and I can highly recommend him. From the very beginning, Morten was excellent at setting a clear and supportive framework for our sessions. He consistently created a space that felt structured, purposeful, and genuinely focused on my goals.</p>
-            <p>What I appreciated most was how Morten brought his personal reflections, professional experience, and deep knowledge of different roles and industries into our conversations. His many years of insight, combined with his honesty, made a real difference for me. Morten's ability to share relevant perspectives and ask the right questions helped me reflect more clearly on my own priorities and ultimately make decisions that truly served me.</p></div></details></div>
+        <article class="q rv" id="uds-01">
+          <div class="who"><b>Projektleder</b><span>Københavns Kommune · 2024-06-05</span></div>
+          <p class="ex">Jeg har haft fornøjelsen af at arbejde tæt sammen med Morten i Teknik- og Miljøforvaltningen, hvor Morten bl.a. fungerer som projektleder, konsulent og sparringspartner i forskellige sammenhænge.</p>
+          <details class="tg"><summary>Læs resten (2 afsnit)</summary><div class="dbody"><p>Jeg kender Morten som en professionel og ambitiøs kollega og som en stærk faglig ressource. Morten har et skarpt analytisk blik, og han har med sin store viden og erfaring indenfor projektledelse og procesoptimering bidraget til at sikre styringen og højne kvaliteten i flere udviklingsprojekter. Bl.a. har Morten været med til at optimere og udvikle nye digitale løsninger og arbejdsgange i et tværgående driftsprojekt med de øvrige forvaltninger. Morten har desuden som projektleder i et strategisk vigtigt og komplekst dataudviklingsprojekt vist, at han er dygtig til at bevare overblikket, sikre fremdriften og skabe ejerskab og samarbejde under selv meget udfordrende omstændigheder.</p><p>Morten er altid opmærksom på muligheder for optimering og samarbejde og gør en dyd ud af at handle på dem, til gavn for både kollegaer og organisation.</p></div></details>
+        </article>
+        <article class="q rv" id="uds-02">
+          <div class="who"><b>Projektdeltager (nu datakonsulent)</b><span>Københavns Kommune · 2024-05-15</span></div>
+          <p class="ex"><b>Morten kan få musikken til at spille i et orkester uden dirigent</b></p><p class="ex">Jeg havde fornøjelsen af at være projektdeltager under Morten i et komplekst data- og økonomiprojekt, der var blevet overdraget fra en ekstern leverandør. Da jeg startede på projektet – lige efter at Morten havde overtaget det – skulle han onboarde mig og hjælpe mig med at etablere relationer til flere projektdeltagere med forskellige faglige profiler og personligheder.</p>
+          <details class="tg"><summary>Læs resten (5 afsnit)</summary><div class="dbody"><p>Morten havde forberedt sig grundigt inden min tiltrædelse, hvilket gjorde, at jeg hurtigt fik en god forståelse for projektets omfang og mine opgaver. Tak for det!</p><p>Morten var fremragende til at bygge bro mellem os projektdeltagere, hvilket gav os en klar forståelse af vores roller i projektet. Han formåede også at give os en tydeligere mål og retning i et ellers kompliceret og diffust projekt, der var født af mange, men ejet af ingen.</p><p>Trods projektets svære betingelser tog Morten ejerskab over opgaven og formåede at vende situationen, så vi kunne arbejde sammen i en meningsfuld retning. Morten var dygtig til at formidle og ”sælge” projektet samt forklare, hvad der var muligt inden for de givne rammer. Dette gav os alle stor tryghed i vores arbejde.</p><p>Morten har en stor viden om forandring og ledelse. Under vores samarbejde introducerede han mig til nogle effektive organisatoriske forandringsmodeller, som jeg har taget med mig videre og nu videreformidler i min nuværende stilling.</p><p>Også tak for det!</p></div></details>
+        </article>
+        <article class="q rv" id="uds-03">
+          <div class="who"><b>Leder</b><span>Københavns Kommune · 2020-08-20</span></div>
+          <p class="ex">Jeg har været leder for Morten i Teknik og Miljøforvaltningen. Jeg kender Morten som en ambitiøs person med et stort engagement og drive. Jeg oplever, at Morten har fokus på at skabe værdi for forretningen gennem digitalisering og optimering af arbejdsgange og processer. […] I udvikling af afdelingen og forretningsområdet har jeg brugt Morten til sparring, idegenerering og iværksættelse af forskellige initiativer.</p>
+        </article>
+        <article class="q rv" id="uds-04" lang="en">
+          <div class="who"><b>Samarbejdspartner, IT</b><span>Københavns Kommune · 2013-01-16</span></div>
+          <p class="ex">&quot;It&#x27;s my great pleasure to work with Morten Thyme on several projects concerning the infrastructure &amp; implementation of technical setup, regarding the fleet of EV&#x27;s &amp; conventional vehicles of the municipality of Copenhagen.</p>
+          <details class="tg"><summary>Læs resten (11 afsnit)</summary><div class="dbody"><p>Our main joined goal is to make sure, that development and implementation of the right solution for the municipality of Copenhagen fleet is aligned with the existing IT-setup &amp; infrastructure driving the goal that 85 % af all vehicles in 2015 are electric or hydrogen-powered.</p><p>The overall program includes among others, following development projects we collaborate on &amp; secure project management and facilitation:</p><p>1. Charging infrastructure for EV&#x27;s</p><p>2. Fleet Management &amp; GPS implementation</p><p>3. Safety &amp; service setup for all vehicles</p><p>4. Transportation planning</p><p>5. Procurement &amp; Sourcing</p><p>6. Billing &amp; future administrative setup for the Municipality</p><p>Morten is the kind of person you can rely on when it comes to meeting deadlines and setting up clear goals to all project participants. Furthermore he is an excellent communicator: Every stakeholder will always be aware of what is expected from them as participants, and the spin-off&#x27;s from a project, when Morten is Project Manager. I have no doubt that the municipality of Copenhagen, will have the best possible possibility of reaching it&#x27;s ambitious goals in 2015, with Morten as dedicated Project Manager.</p><p>Morten&#x27;s interpersonel skills, track record/experience as Project Manager, strategic mindset, political awareness, dedicated focus &amp; high work ethics makes it a pleasure having a busy &amp; exciting day at work.</p><p>I hope to collaborate with Morten on future projects as well. For further recommendations I&#x27;m avaliable.&quot;</p></div></details>
+        </article>
+        <article class="q rv" id="uds-05" lang="en">
+          <div class="who"><b>Leder, SAS Scandinavia Promotion</b><span>SAS-Gruppen · 2008-10-26</span></div>
+          <p class="ex">After completion of the SAS trainee program, which Morten ended as a trainee in our department called SAS Scandinavia Promotion, we were pleased that Morten could continue working for us until June 30, 2002.</p>
+          <details class="tg"><summary>Læs resten (3 afsnit)</summary><div class="dbody"><p>Morten worked on a contract where his primarily job was to develop and coordinate different Scandinavian projects in close collaboration with our colleagues in Denmark, Norway, Sweden and Finland. The different projects included development and implementation of a Workspace to improve collaboration and knowledge sharing across the countries. Development of internal business reports to secure a genuine and transparent overview between the countries. Development of internet site for our convention product. Working with and negotiation of Official airline agreements.</p><p>Morten has accomplished all these different projects with great passion and good results. His work style and dedication has left a very satisfying result for SAS.</p><p>Morten has in addition gained great insight of both leisure and business tourism and learned to work closely with external partners with different expectations and goals. To sum up we have been very pleased to have Morten onboard. I can only give him my best recommendation.</p></div></details>
+        </article>
+        <article class="q rv" id="uds-06" lang="en">
+          <div class="who"><b>Interim Director</b><span>180°academy · 2008-08-04</span></div>
+          <p class="ex">As an interim director of 180academy, I have worked with Morten for three months. Morten has been employed by the academy since November 2007 as our Office Manager. Here he has been responsible for our daily operations.</p>
+          <details class="tg"><summary>Læs resten (3 afsnit)</summary><div class="dbody"><p>I know Morten as a very reliant, committed, hands-on and ambitious person, and working with him I have felt that our daily operations have been in the absolute best hands.</p><p>Due to the decision of finding another future owner of the academy - and this process is currently running - the board have decided to close down the Copenhagen Office. This means Morten will end his employment with the academy by the end of September 2008.</p><p>I can warmly recommend Morten in a future similar position. Please feel free to contact me through Morten, in case you would like me to explain the above further.</p></div></details>
+        </article>
+        <article class="q rv" id="uds-07" lang="en">
+          <div class="who"><b>Consulting Director</b><span>180°academy · 2008-07-31</span></div>
+          <p class="ex">Morten Thyme […] has been employed in 180° Academy as an Office Manager from November 2007 to September 2008 during which period, I have been a Consulting Director, working for the Academy with my team in Berlin. Morten&#x27;s main tasks have been to manage daily operations and to built up administrative systems and workflow. Morten has worked closely with us in Berlin as well as with the board, proving to be a great team worker and a loyal colleague.</p>
+          <details class="tg"><summary>Læs resten (4 afsnit)</summary><div class="dbody"><p>Morten always delivers high quality results and thought-through solutions. With a great passion for details, his work style is dedicated and enthusiastic, never losing the overview, even in times with tight deadlines and big workloads. Towards students, partners and subcontractors Morten has always been helpful and resolute, acting in the best interest of the Academy to create a win-win solution.</p><p>During Morten&#x27;s employment at the Academy, he has also been involved in numerous projects within sales and marketing. Even in projects not directly related to his core competence, Morten has shown his ability to handle highly complex tasks and create successful solutions.</p><p>The 180° Academy Board have decided to look for new owners to further develop and manage the Academy, a process currently running. As a result of this process, it has been necessary for us to release Morten from his contract, a decision we are very sorry about, as it is a pleasure to have Morten on our team.</p><p>I can only give him my best recommendation. Please don&#x27;t hesitate to call me for further questions.</p></div></details>
+        </article>
+        <article class="q rv" id="uds-08" lang="en">
+          <div class="who"><b>Leder, Microsoft EMEA</b><span>Microsoft International · 2008-03-31</span></div>
+          <p class="ex">Morten Thyme […] has been employed in the Headquarter of Microsoft Europe, Middle East, and Africa in a role as Project Leader from November 2004 to June 2007. His main task has been to lead an international, marketing oriented, partner solution portal project. Morten has during the period delivered very high quality results. His dedication, flexibility and enthusiasm has ensured that all milestones have been delivered with quality and creativity. He has shown ability to deal with high complexity and workload, without losing overview and direction.</p>
+          <details class="tg"><summary>Læs resten (2 afsnit)</summary><div class="dbody"><p>During the period, Morten has been involved in a number of other projects as well. He has supported with implementation of partner solution portals in all regions across the world, and during the period Morten has taken on several extra projects for his EMEA colleagues, always with great passion and results.</p><p>It has been a great pleasure to work with Morten, and I can only give him my best and warmest recommendation.</p></div></details>
+        </article>
+        <article class="q rv" id="uds-09">
+          <div class="who"><b>Områdechef, Børne- og Ungdomsforvaltningens Teknik- og Ejendomsservice</b><span>Københavns Kommune</span></div>
+          <p class="ex">Morten har været god til at lytte til mine afdelingsledere og medarbejderes hverdag. Der er inviteret til dialog og søgt nye samarbejdsformer, så vi alle kan levere den ydelse, der forventes af os med mange snitflader og modsatrettede hensyn</p>
+        </article>
+        <article class="q rv" id="uds-10">
+          <div class="who"><b>Enhedschef, Renhold Nord</b><span>Københavns Kommune</span></div>
+          <p class="ex">Morten lytter og forsøger at se og løse problemstillingerne fra begge sider af bordet. Det sker også ved arbejdskraft uden for egen forvaltning. Servicen skaber hjælp til selvhjælp i den anden forvaltning – og på sigt værdi i PKR i form af mere tilfredse samarbejdspartnere, der samtidig stiller mere kvalificerede og velovervejede spørgsmål</p>
+        </article>
+        <article class="q rv" id="uds-11">
+          <div class="who"><b>Enhedschef, Kørsels- og Vintertjenesten (efter samråd med driftskoordinatorer)</b><span>Københavns Kommune</span></div>
+          <p class="ex">Morten opfattes som særdeles kompetent, er proaktiv, følger opgaverne til dørs og har meget høj kvalitet i opgaveløsningen</p>
+        </article>
+        <article class="q rv" id="uds-12">
+          <div class="who"><b>Enhedschef, Grøn Drift City</b><span>Københavns Kommune</span></div>
+          <p class="ex">Morten var retningsgivende og vedholdende i forhold til formålet. Dette var, med mange interessenter, kulturer og holdninger, med til at opgaven kom i mål</p>
+        </article>
+        <article class="q rv" id="uds-13">
+          <div class="who"><b>Driftskoordinator, Byinventar</b><span>Københavns Kommune</span></div>
+          <p class="ex">Morten er en god samarbejdspartner, der lyttede til alle og kunne omsætte ønsker og problematikker til løsninger i krydsfeltet mellem driften, administrationen og de eksterne partnere</p>
+        </article>
+        <article class="q rv" id="uds-14">
+          <div class="who"><b>Enhedschef, Bemandede Legepladser</b><span>Københavns Kommune</span></div>
+          <p class="ex">Den gode forberedelse i vores indledende møder, og din planlagte approach i forhold til at tune medarbejderne ind på opgaven, har uden tvivl været med til, at vi er kommet godt i gang, og at medarbejderne spiller med, og vi kan komme i mål, med en god konsensus om opgaven.</p>
+        </article>
+        <article class="q rv" id="uds-15" lang="en">
+          <div class="who"><b>Kandidatstuderende, CBS</b><span>Copenhagen Business School · 2026-06-23</span></div>
+          <p class="ex">I had the great fortune of meeting Morten through the CBS Mentorship Program, where he supported me in a 1:1 mentoring relationship during my job search journey.</p>
+          <details class="tg"><summary>Læs resten (5 afsnit)</summary><div class="dbody"><p>[…]</p><p>He&#x27;s the kind of mentor who genuinely cares and listens. Before each session, he would always ask what I wanted to focus on, and he came prepared with thoughtful, tailored advice. He guided me through several rounds of CV revisions and encouraged me to build a portfolio. Both made a tangible difference in my applications. […]</p><p>One piece of advice from him has stayed with me: our careers are long marathons, and if our mental state breaks down, recovery takes much longer than prevention. That perspective helped me step back and stay more grounded when things felt overwhelming.</p><p>What I especially appreciated was his openness to going beyond his own expertise. When I shared my interest in AI, he offered informed perspectives from his professional experience and, recognizing where specialized technical insights would be valuable, proactively facilitated an introduction to a contact in tech R&amp;D. I later had a valuable conversation with that connection, which gave me a clearer sense of possible career paths.</p><p>Overall, I&#x27;m truly grateful for Morten&#x27;s time, sincerity, and steady encouragement throughout this journey. It made a real difference in how I navigated both the job search and my own mindset in Denmark.</p></div></details>
+        </article>
+        <article class="q rv" id="uds-16" lang="en">
+          <div class="who"><b>Tidligere studerende, CBS</b><span>Copenhagen Business School · 2025-12-28</span></div>
+          <p class="ex">I had the pleasure of having Morten as my mentor while I was a student at CBS facing a key decision between continuing my studies (master&#x27;s degree) or pursuing a job full-time. From the outset, Morten created a clear, structured, and supportive framework for our conversations.</p>
+          <details class="tg"><summary>Læs resten (2 afsnit)</summary><div class="dbody"><p>Drawing on his own experience and insight, Morten combined honest reflection with practical tools, including prioritization and Descartes&#x27; quadrant, to help me structure my thinking and challenge my assumptions. He consistently asked the right questions and provided relevant perspectives.</p><p>Ultimately, I chose to continue my studies. While that decision later proved not to be the optimal one in itself, the mentorship was highly valuable. The process gave me clarity and confidence, and I have since ended up exactly where I should be.</p></div></details>
+        </article>
+        <article class="q rv" id="uds-17" lang="en">
+          <div class="who"><b>Mentee i mentorprogram</b><span>Copenhagen Business School, mentorprogram (via alumnetilknytning) · 2025-11-19</span></div>
+          <p class="ex">I had the pleasure of working with Morten through a mentorship program, and I can highly recommend him. From the very beginning, Morten was excellent at setting a clear and supportive framework for our sessions. He consistently created a space that felt structured, purposeful, and genuinely focused on my goals.</p>
+          <details class="tg"><summary>Læs resten (1 afsnit)</summary><div class="dbody"><p>What I appreciated most was how Morten brought his personal reflections, professional experience, and deep knowledge of different roles and industries into our conversations. His many years of insight, combined with his honesty, made a real difference for me. Morten&#x27;s ability to share relevant perspectives and ask the right questions helped me reflect more clearly on my own priorities and ultimately make decisions that truly served me.</p></div></details>
+        </article>
       </div>
     </div>
     <div class="next"><span>Næste</span><div><a href="#uddannelse">Fundamentet</a> <em>– 120 ECTS ledelse, certificeringer og ni kurser.</em></div></div>
@@ -1060,11 +1067,10 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
     <h2>Lad os tage en snak</h2>
     <div class="contact">
       <a href="mailto:morten.thyme@proton.me">morten.thyme@proton.me</a>
-      <a href="tel:+4540730710">+45 40 73 07 10</a>
       <a href="https://www.linkedin.com/in/mortenthymefalck" target="_blank" rel="noopener">linkedin.com/in/mortenthymefalck</a>
       <a href="#top">Til toppen ↑</a>
     </div>
-    <div class="fine">Genereret fra et versionsstyret videnssystem. Alle oplysninger er verificerede pr. 14. december 2026; tal er beregnet pr. december 2026. Udsagn gengives ordret og kun med afsenderens rolle; udeladelser er markeret med […]. Offentlig version: kun udsagn, der allerede er offentliggjort som anbefalinger.</div>
+    <div class="fine">Genereret fra et versionsstyret videnssystem. Alle oplysninger er verificerede pr. 14. december 2026; tal er beregnet pr. december 2026. Udsagn gengives ordret og kun med afsenderens rolle; udeladelser er markeret med […].</div>
   </div>
 </footer>
 
@@ -1123,12 +1129,13 @@ footer .fine{border-top:1px solid rgba(255,255,255,.14); margin-top:28px; paddin
   function openTarget(id){
     var el=id && d.getElementById(id); if(!el) return;
     var p=el; while(p){ if(p.tagName==='DETAILS') p.open=true; p=p.parentElement; }
-    if(el.classList.contains('ini')){ el.classList.add('flash'); setTimeout(function(){el.classList.remove('flash')},1600); }
+    el.querySelectorAll(':scope > details').forEach(function(x){x.open=true});
+    if(el.classList.contains('ini') || el.classList.contains('q')){ el.classList.add('flash'); setTimeout(function(){el.classList.remove('flash')},1600); }
   }
   d.addEventListener('click',function(e){
     var a=e.target.closest('a[href^="#"]'); if(!a) return;
     var id=a.getAttribute('href').slice(1); var el=d.getElementById(id);
-    if(el && (el.tagName==='DETAILS' || el.closest('details'))){
+    if(el && (el.tagName==='DETAILS' || el.closest('details') || el.classList.contains('q'))){
       e.preventDefault(); openTarget(id);
       history.replaceState(null,'','#'+id);
       setTimeout(function(){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})},30);
